@@ -843,6 +843,8 @@ nav {
         padding: 60px 40px;
     }
 
+
+
     .slider,
     .info {
         width: 100%;
@@ -948,7 +950,12 @@ nav {
 
 
 /* Mobile */
-@media (max-width: 768px) {
+@media (max-width: 790px) {
+    .whoo{
+        display: flex; 
+        justify-content: space-between;
+        flex-shrink: 1;
+    }
     .testimonial-section {
         padding: 40px 20px;
     }
@@ -1005,5 +1012,1560 @@ nav {
         padding: 12px 15px;
         bottom: 20px;
         right: 20px;
+    }
+}
+
+
+/* ========================================
+   RESPONSIVE MEDIA QUERIES
+   ======================================== */
+
+/* Large Desktop (1400px and up) - Already covered by default styles */
+
+/* Desktop (1200px - 1399px) */
+@media (max-width: 1399px) {
+    .section-1 {
+        padding: 60px 40px;
+    }
+    
+    .cards {
+        width: 70%;
+    }
+    
+    .section-2 > div {
+        margin: 0px 40px;
+        padding: 0px 60px;
+    }
+}
+
+/* Large Tablet / Small Desktop (1024px - 1199px) */
+@media (max-width: 1199px) {
+    nav {
+        padding: 0px 20px;
+    }
+    
+    .logo-nav img {
+        height: 75px;
+    }
+    
+    .hero {
+        padding: 40px;
+    }
+    
+    .hero h1 {
+        font-size: 3rem;
+    }
+    
+    .hero h4 {
+        font-size: 20px;
+    }
+    
+    .cards {
+        width: 80%;
+    }
+    
+    .section-1 h2 {
+        font-size: 48px;
+    }
+    
+    .section-2 h2 {
+        font-size: 48px;
+    }
+    
+    .section-2 > div {
+        margin: 0px 20px;
+        padding: 0px 40px;
+    }
+    
+    .who-img {
+        width: 400px;
+        height: 400px;
+    }
+    
+    .who-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
+    .faq-item {
+        width: 90%;
+        max-width: 766px;
+    }
+    
+    .section-4 {
+        padding: 60px 40px;
+    }
+    
+    .testimonial-section {
+        gap: 30px;
+    }
+}
+
+/* Tablet (768px - 1023px) */
+@media (max-width: 1023px) {
+    .cards {
+        width: 90%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .section-1 {
+        padding: 50px 30px;
+    }
+    
+    .section-1 h2 {
+        font-size: 40px;
+    }
+    
+    .section-2 {
+        padding: 60px 0;
+    }
+    
+    .section-2 > div {
+        margin: 0px 30px;
+        padding: 0px 20px;
+    }
+    
+    .section-2 h2 {
+        font-size: 40px;
+        margin-bottom: 3rem;
+    }
+    
+    .whoo {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .who {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+    
+    .who-img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        aspect-ratio: 1;
+    }
+    
+    .section-3 {
+        padding: 3rem 20px;
+    }
+    
+    .section-3 h2 {
+        font-size: 36px;
+    }
+    
+    .faq-item {
+        width: 95%;
+    }
+    
+    .section-4-head p {
+        width: 70%;
+    }
+    
+    .testimonial-section {
+        flex-direction: column;
+    }
+    
+    .slider,
+    .info {
+        width: 100%;
+    }
+    
+    .slider {
+        margin-bottom: 30px;
+    }
+    
+    .text-1 {
+        width: 100%;
+    }
+    
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+}
+
+/* Mobile Landscape / Small Tablet (650px - 767px) */
+@media (max-width: 767px) {
+    .upper-header {
+        font-size: 0.75rem;
+        padding: 8px 15px;
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        min-height: 60px;
+    }
+    
+    nav {
+        padding: 10px 15px;
+    }
+    
+    .logo-nav img {
+        height: 60px;
+    }
+    
+    .links {
+        display: none;
+    }
+    
+    .menu {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .hero {
+        flex-direction: column-reverse;
+        padding: 30px 20px;
+        gap: 30px;
+    }
+    
+    .hero-1 {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+        margin-top: 2rem;
+    }
+    
+    .hero h4 {
+        width: 100%;
+        font-size: 18px;
+    }
+    
+    .hero-image {
+        width: 100%;
+        max-width: 350px;
+    }
+    
+    .hero-image img {
+        width: 100%;
+        height: auto;
+        max-width: 350px;
+        max-height: 350px;
+    }
+    
+    .hero-btn {
+        width: 60%;
+        min-width: 200px;
+    }
+    
+    .section-1 {
+        padding: 40px 20px;
+    }
+    
+    .text-center {
+        margin-bottom: 40px;
+    }
+    
+    .section-1 h2 {
+        font-size: 32px;
+    }
+    
+    .cards {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-bottom: 32px;
+    }
+    
+    .card {
+        padding: 1.5rem;
+    }
+    
+    .section-2 > div {
+        margin: 0px 15px;
+        padding: 0px 15px;
+    }
+    
+    .section-2 h2 {
+        font-size: 32px;
+    }
+    
+    .who-text h3 {
+        font-size: 18px;
+        margin-bottom: 16px;
+    }
+    
+    .who-text p {
+        font-size: 15px;
+    }
+    
+    .section-3 h2 {
+        font-size: 28px;
+    }
+    
+    .faq-item {
+        width: 100%;
+    }
+    
+    .faq-header h3 {
+        font-size: 18px;
+    }
+    
+    .faq-header span {
+        font-size: 20px;
+    }
+    
+    .section-4 {
+        padding: 40px 20px;
+    }
+    
+    .section-4-head h1 {
+        font-size: 36px;
+    }
+    
+    .section-4-head p {
+        width: 90%;
+        font-size: 16px;
+    }
+    
+    .slider {
+        padding: 30px 20px;
+    }
+    
+    .stats {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .stats h1 {
+        font-size: 40px;
+    }
+    
+    .box {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .footer {
+        padding: 50px 2rem 20px;
+    }
+    
+    .footer-container {
+        gap: 30px;
+    }
+}
+
+/* Mobile (480px - 649px) */
+@media (max-width: 649px) {
+    .upper-header {
+        display: none;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .hero h4 {
+        font-size: 16px;
+    }
+    
+    .hero-image {
+        max-width: 300px;
+    }
+    
+    .hero-image img {
+        max-width: 300px;
+        max-height: 300px;
+    }
+    
+    .hero-btn {
+        width: 70%;
+        height: 48px;
+        font-size: 15px;
+    }
+    
+    .section-1 h2 {
+        font-size: 28px;
+    }
+    
+    .section-1 button {
+        width: 180px;
+        height: 44px;
+        font-size: 14px;
+    }
+    
+    .section-2 h2 {
+        font-size: 28px;
+    }
+    
+    .section-2 button {
+        width: 180px;
+        height: 44px;
+        font-size: 14px;
+    }
+    
+    .who-main {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    
+    .who-logo {
+        margin-bottom: 1rem;
+    }
+    
+    .section-3 h2 {
+        font-size: 24px;
+    }
+    
+    .faq-header {
+        padding: 14px 18px;
+    }
+    
+    .faq-header h3 {
+        font-size: 16px;
+    }
+    
+    .faq-body p {
+        font-size: 14px;
+        margin: 12px 0 16px;
+    }
+    
+    .section-4-head h1 {
+        font-size: 28px;
+    }
+    
+    .section-4-head p {
+        width: 95%;
+        font-size: 15px;
+    }
+    
+    .text {
+        font-size: 15px;
+    }
+    
+    .user h4 {
+        font-size: 15px;
+    }
+    
+    .user span {
+        font-size: 13px;
+    }
+    
+    .info h2 {
+        font-size: 28px;
+    }
+    
+    .stats h1 {
+        font-size: 36px;
+    }
+    
+    .purple,
+    .red {
+        font-size: 26px;
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .footer-box h3 {
+        font-size: 18px;
+    }
+    
+    .footer-box p {
+        font-size: 13px;
+    }
+    
+    .footer-box ul li {
+        font-size: 13px;
+    }
+}
+
+/* Small Mobile (320px - 479px) */
+@media (max-width: 479px) {
+    nav {
+        padding: 8px 10px;
+    }
+    
+    .logo-nav img {
+        height: 50px;
+    }
+    
+    .hero {
+        padding: 20px 15px;
+    }
+    
+    .hero h1 {
+        font-size: 1.75rem;
+        margin-top: 1rem;
+    }
+    
+    .hero h4 {
+        font-size: 14px;
+    }
+    
+    .hero-image {
+        max-width: 250px;
+    }
+    
+    .hero-image img {
+        max-width: 250px;
+        max-height: 250px;
+    }
+    
+    .hero-btn {
+        width: 80%;
+        height: 45px;
+        font-size: 14px;
+    }
+    
+    .section-1 {
+        padding: 30px 15px;
+    }
+    
+    .section-1 h2 {
+        font-size: 24px;
+    }
+    
+    .text-section-1 {
+        font-size: 12px;
+    }
+    
+    .card {
+        padding: 1.25rem;
+    }
+    
+    .card-heading {
+        font-size: 18px;
+    }
+    
+    .card p {
+        font-size: 14px;
+    }
+    
+    .section-1 button {
+        width: 160px;
+        height: 42px;
+        font-size: 13px;
+    }
+    
+    .section-2 > div {
+        margin: 0px 10px;
+        padding: 0px 10px;
+    }
+    
+    .section-2 h2 {
+        font-size: 24px;
+        margin-bottom: 2rem;
+    }
+    
+    .section-2 p {
+        font-size: 13px;
+    }
+    
+    .who-text h3 {
+        font-size: 16px;
+    }
+    
+    .who-text p {
+        font-size: 14px;
+    }
+    
+    .section-2 button {
+        width: 160px;
+        height: 42px;
+        font-size: 13px;
+        margin-top: 2rem;
+    }
+    
+    .section-3 {
+        padding: 2rem 10px;
+    }
+    
+    .section-3 h2 {
+        font-size: 22px;
+        margin-bottom: 24px;
+    }
+    
+    .section-3 p {
+        font-size: 12px;
+    }
+    
+    .faq-header {
+        padding: 12px 15px;
+    }
+    
+    .faq-header h3 {
+        font-size: 15px;
+    }
+    
+    .faq-header span {
+        font-size: 18px;
+    }
+    
+    .faq-body {
+        padding: 0 15px;
+    }
+    
+    .faq-body p {
+        font-size: 13px;
+    }
+    
+    .section-4 {
+        padding: 30px 15px;
+    }
+    
+    .section-4-head h1 {
+        font-size: 24px;
+    }
+    
+    .text-section-4 {
+        font-size: 12px;
+    }
+    
+    .section-4-head p {
+        font-size: 14px;
+    }
+    
+    .slider {
+        padding: 20px 15px;
+        border-radius: 15px;
+    }
+    
+    .stars {
+        font-size: 18px;
+    }
+    
+    .text {
+        font-size: 14px;
+        margin: 15px 0;
+    }
+    
+    .user img {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .user h4 {
+        font-size: 14px;
+    }
+    
+    .user span {
+        font-size: 12px;
+    }
+    
+    .controls button {
+        padding: 8px 12px;
+    }
+    
+    .dots span {
+        width: 8px;
+        height: 8px;
+    }
+    
+    .info h2 {
+        font-size: 24px;
+    }
+    
+    .stats h1 {
+        font-size: 32px;
+    }
+    
+    .stats p {
+        font-size: 11px;
+    }
+    
+    .box {
+        padding: 20px;
+    }
+    
+    .purple,
+    .red {
+        font-size: 24px;
+    }
+    
+    .box div {
+        font-size: 11px;
+    }
+    
+    #topBtn {
+        padding: 12px 15px;
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .footer {
+        padding: 40px 1.5rem 15px;
+    }
+    
+    .footer-box h3 {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+    
+    .footer-box p {
+        font-size: 12px;
+    }
+    
+    .footer-logo {
+        width: 40px;
+    }
+    
+    .social-icons a {
+        font-size: 18px;
+        padding: 6px;
+    }
+    
+    .footer-bottom {
+        font-size: 12px;
+        margin-top: 30px;
+    }
+}
+
+/* Extra Small Mobile (below 320px) */
+@media (max-width: 319px) {
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+    
+    .hero-btn {
+        width: 90%;
+        font-size: 13px;
+    }
+    
+    .section-1 h2,
+    .section-2 h2,
+    .section-3 h2,
+    .section-4-head h1,
+    .info h2 {
+        font-size: 20px;
+    }
+    
+    .hero-image {
+        max-width: 200px;
+    }
+    
+    .hero-image img {
+        max-width: 200px;
+        max-height: 200px;
+    }
+}
+
+
+/* ========================================
+   RESPONSIVE MEDIA QUERIES
+   ======================================== */
+
+/* Large Desktop (1400px and up) - Already covered by default styles */
+
+/* Desktop (1200px - 1399px) */
+@media (max-width: 1399px) {
+    .section-1 {
+        padding: 60px 40px;
+    }
+    
+    .cards {
+        width: 70%;
+    }
+    
+    .section-2 > div {
+        margin: 0px 40px;
+        padding: 0px 60px;
+    }
+}
+
+/* Large Tablet / Small Desktop (1024px - 1199px) */
+@media (max-width: 1199px) {
+    nav {
+        padding: 0px 20px;
+    }
+    
+    .logo-nav img {
+        height: 75px;
+    }
+    
+    .hero {
+        padding: 40px;
+    }
+    
+    .hero h1 {
+        font-size: 3rem;
+    }
+    
+    .hero h4 {
+        font-size: 20px;
+    }
+    
+    .hero-image {
+        width: 380px;
+        height: 380px;
+    }
+    
+    .hero-image img {
+        width: 380px;
+        height: 380px;
+        object-fit: cover;
+    }
+    
+    .cards {
+        width: 80%;
+    }
+    
+    .section-1 h2 {
+        font-size: 48px;
+    }
+    
+    .section-1 button {
+        display: block;
+        margin: 0 auto;
+    }
+    
+    .section-2 h2 {
+        font-size: 48px;
+    }
+    
+    .section-2 > div {
+        margin: 0px 20px;
+        padding: 0px 40px;
+    }
+    
+    .section-2 button {
+        display: block;
+        margin: 3rem auto 0;
+    }
+    
+    .who-img {
+        width: 400px;
+        height: 400px;
+    }
+    
+    .who-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
+    .faq-item {
+        width: 90%;
+        max-width: 766px;
+    }
+    
+    .section-4 {
+        padding: 60px 40px;
+    }
+    
+    .testimonial-section {
+        gap: 30px;
+    }
+}
+
+/* Tablet (768px - 1023px) */
+@media (max-width: 1023px) {
+    .cards {
+        width: 90%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .section-1 {
+        padding: 50px 30px;
+    }
+    
+    .section-1 h2 {
+        font-size: 40px;
+    }
+    
+    .section-1 button {
+        display: block;
+        margin: 0 auto;
+    }
+    
+    .section-2 {
+        padding: 60px 0;
+    }
+    
+    .section-2 > div {
+        margin: 0px 30px;
+        padding: 0px 20px;
+    }
+    
+    .section-2 h2 {
+        font-size: 40px;
+        margin-bottom: 3rem;
+    }
+    
+    .section-2 button {
+        display: block;
+        margin: 3rem auto 0;
+    }
+    
+    .whoo {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .who {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+    
+    .who-main {
+        flex-direction: row;
+        text-align: left;
+        align-items: flex-start;
+    }
+    
+    .who-logo {
+        flex-shrink: 0;
+    }
+    
+    .who-img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        aspect-ratio: 1;
+    }
+    
+    .section-3 {
+        padding: 3rem 20px;
+    }
+    
+    .section-3 h2 {
+        font-size: 36px;
+    }
+    
+    .faq-item {
+        width: 95%;
+    }
+    
+    .section-4-head p {
+        width: 70%;
+    }
+    
+    .testimonial-section {
+        flex-direction: column;
+    }
+    
+    .slider,
+    .info {
+        width: 100%;
+    }
+    
+    .slider {
+        margin-bottom: 30px;
+    }
+    
+    .text-1 {
+        width: 100%;
+    }
+    
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+}
+
+/* Mobile Landscape / Small Tablet (650px - 767px) */
+@media (max-width: 767px) {
+    .upper-header {
+        font-size: 0.75rem;
+        padding: 8px 15px;
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        min-height: 60px;
+    }
+    
+    nav {
+        padding: 10px 15px;
+    }
+    
+    .logo-nav img {
+        height: 60px;
+    }
+    
+    .links {
+        display: none;
+    }
+    
+    .menu {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .hero {
+        flex-direction: column-reverse;
+        padding: 30px 20px;
+        gap: 30px;
+    }
+    
+    .hero-1 {
+        width: 100%;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+        margin-top: 2rem;
+    }
+    
+    .hero h4 {
+        width: 100%;
+        font-size: 18px;
+    }
+    
+    .hero-image {
+        width: 350px;
+        height: 350px;
+        overflow: hidden;
+    }
+    
+    .hero-image img {
+        width: 350px;
+        height: 350px;
+        object-fit: cover;
+    }
+    
+    .hero-btn {
+        width: 60%;
+        min-width: 200px;
+    }
+    
+    .section-1 {
+        padding: 40px 20px;
+    }
+    
+    .text-center {
+        margin-bottom: 40px;
+    }
+    
+    .section-1 h2 {
+        font-size: 32px;
+    }
+    
+    .section-1 button {
+        margin: 0 auto;
+    }
+    
+    .cards {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-bottom: 32px;
+    }
+    
+    .card {
+        padding: 1.5rem;
+    }
+    
+    .section-2 > div {
+        margin: 0px 15px;
+        padding: 0px 15px;
+    }
+    
+    .section-2 h2 {
+        font-size: 32px;
+    }
+    
+    .section-2 button {
+        display: block;
+        margin: 3rem auto 0;
+    }
+    
+    .who-main {
+        flex-direction: row;
+        text-align: left;
+        align-items: flex-start;
+    }
+    
+    .who-logo {
+        flex-shrink: 0;
+    }
+    
+    .who-text h3 {
+        font-size: 18px;
+        margin-bottom: 16px;
+    }
+    
+    .who-text p {
+        font-size: 15px;
+    }
+    
+    .section-3 h2 {
+        font-size: 28px;
+    }
+    
+    .faq-item {
+        width: 100%;
+    }
+    
+    .faq-header h3 {
+        font-size: 18px;
+    }
+    
+    .faq-header span {
+        font-size: 20px;
+    }
+    
+    .section-4 {
+        padding: 40px 20px;
+    }
+    
+    .section-4-head h1 {
+        font-size: 36px;
+    }
+    
+    .section-4-head p {
+        width: 90%;
+        font-size: 16px;
+    }
+    
+    .slider {
+        padding: 30px 20px;
+    }
+    
+    .stats {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .stats h1 {
+        font-size: 40px;
+    }
+    
+    .box {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .footer {
+        padding: 50px 2rem 20px;
+    }
+    
+    .footer-container {
+        gap: 30px;
+    }
+}
+
+/* Mobile (480px - 649px) */
+@media (max-width: 649px) {
+    .upper-header {
+        display: none;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .hero h4 {
+        font-size: 16px;
+    }
+    
+    .hero-image {
+        max-width: 300px;
+    }
+    
+    .hero-image img {
+        width: 300px;
+        height: 300px;
+        object-fit: cover;
+    }
+    
+    .hero-btn {
+        width: 70%;
+        height: 48px;
+        font-size: 15px;
+    }
+    
+    .section-1 h2 {
+        font-size: 28px;
+    }
+    
+    .section-1 button {
+        width: 180px;
+        height: 44px;
+        font-size: 14px;
+        display: block;
+        margin: 0 auto;
+    }
+    
+    .section-2 h2 {
+        font-size: 28px;
+    }
+    
+    .section-2 button {
+        width: 180px;
+        height: 44px;
+        font-size: 14px;
+        display: block;
+        margin: 3rem auto 0;
+    }
+    
+    .who-main {
+        flex-direction: row;
+        text-align: left;
+        align-items: flex-start;
+    }
+    
+    .who-logo {
+        flex-shrink: 0;
+        margin-bottom: 0;
+    }
+    
+    .section-3 h2 {
+        font-size: 24px;
+    }
+    
+    .faq-header {
+        padding: 14px 18px;
+    }
+    
+    .faq-header h3 {
+        font-size: 16px;
+    }
+    
+    .faq-body p {
+        font-size: 14px;
+        margin: 12px 0 16px;
+    }
+    
+    .section-4-head h1 {
+        font-size: 28px;
+    }
+    
+    .section-4-head p {
+        width: 95%;
+        font-size: 15px;
+    }
+    
+    .text {
+        font-size: 15px;
+    }
+    
+    .user h4 {
+        font-size: 15px;
+    }
+    
+    .user span {
+        font-size: 13px;
+    }
+    
+    .info h2 {
+        font-size: 28px;
+    }
+    
+    .stats h1 {
+        font-size: 36px;
+    }
+    
+    .purple,
+    .red {
+        font-size: 26px;
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .footer-box h3 {
+        font-size: 18px;
+    }
+    
+    .footer-box p {
+        font-size: 13px;
+    }
+    
+    .footer-box ul li {
+        font-size: 13px;
+    }
+}
+
+/* Small Mobile (320px - 479px) */
+@media (max-width: 479px) {
+    nav {
+        padding: 8px 10px;
+    }
+    
+    .logo-nav img {
+        height: 50px;
+    }
+    
+    .hero {
+        padding: 20px 15px;
+    }
+    
+    .hero h1 {
+        font-size: 1.75rem;
+        margin-top: 1rem;
+    }
+    
+    .hero h4 {
+        font-size: 14px;
+    }
+    
+    .hero-image {
+        max-width: 250px;
+    }
+    
+    .hero-image img {
+        width: 250px;
+        height: 250px;
+        object-fit: cover;
+    }
+    
+    .hero-btn {
+        width: 80%;
+        height: 45px;
+        font-size: 14px;
+    }
+    
+    .section-1 {
+        padding: 30px 15px;
+    }
+    
+    .section-1 h2 {
+        font-size: 24px;
+    }
+    
+    .text-section-1 {
+        font-size: 12px;
+    }
+    
+    .card {
+        padding: 1.25rem;
+    }
+    
+    .card-heading {
+        font-size: 18px;
+    }
+    
+    .card p {
+        font-size: 14px;
+    }
+    
+    .section-1 button {
+        width: 160px;
+        height: 42px;
+        font-size: 13px;
+        display: block;
+        margin: 0 auto;
+    }
+    
+    .section-2 > div {
+        margin: 0px 10px;
+        padding: 0px 10px;
+    }
+    
+    .section-2 h2 {
+        font-size: 24px;
+        margin-bottom: 2rem;
+    }
+    
+    .section-2 p {
+        font-size: 13px;
+    }
+    
+    .section-2 button {
+        width: 160px;
+        height: 42px;
+        font-size: 13px;
+        display: block;
+        margin: 2rem auto 0;
+    }
+    
+    .who-main {
+        flex-direction: row;
+        text-align: left;
+        align-items: flex-start;
+    }
+    
+    .who-logo {
+        flex-shrink: 0;
+        margin-bottom: 0;
+    }
+    
+    .who-text h3 {
+        font-size: 16px;
+    }
+    
+    .who-text p {
+        font-size: 14px;
+    }
+    
+    .section-3 {
+        padding: 2rem 10px;
+    }
+    
+    .section-3 h2 {
+        font-size: 22px;
+        margin-bottom: 24px;
+    }
+    
+    .section-3 p {
+        font-size: 12px;
+    }
+    
+    .faq-header {
+        padding: 12px 15px;
+    }
+    
+    .faq-header h3 {
+        font-size: 15px;
+    }
+    
+    .faq-header span {
+        font-size: 18px;
+    }
+    
+    .faq-body {
+        padding: 0 15px;
+    }
+    
+    .faq-body p {
+        font-size: 13px;
+    }
+    
+    .section-4 {
+        padding: 30px 15px;
+    }
+    
+    .section-4-head h1 {
+        font-size: 24px;
+    }
+    
+    .text-section-4 {
+        font-size: 12px;
+    }
+    
+    .section-4-head p {
+        font-size: 14px;
+    }
+    
+    .slider {
+        padding: 20px 15px;
+        border-radius: 15px;
+    }
+    
+    .stars {
+        font-size: 18px;
+    }
+    
+    .text {
+        font-size: 14px;
+        margin: 15px 0;
+    }
+    
+    .user img {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .user h4 {
+        font-size: 14px;
+    }
+    
+    .user span {
+        font-size: 12px;
+    }
+    
+    .controls button {
+        padding: 8px 12px;
+    }
+    
+    .dots span {
+        width: 8px;
+        height: 8px;
+    }
+    
+    .info h2 {
+        font-size: 24px;
+    }
+    
+    .stats h1 {
+        font-size: 32px;
+    }
+    
+    .stats p {
+        font-size: 11px;
+    }
+    
+    .box {
+        padding: 20px;
+    }
+    
+    .purple,
+    .red {
+        font-size: 24px;
+    }
+    
+    .box div {
+        font-size: 11px;
+    }
+    
+    #topBtn {
+        padding: 12px 15px;
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .footer {
+        padding: 40px 1.5rem 15px;
+    }
+    
+    .footer-box h3 {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+    
+    .footer-box p {
+        font-size: 12px;
+    }
+    
+    .footer-logo {
+        width: 40px;
+    }
+    
+    .social-icons a {
+        font-size: 18px;
+        padding: 6px;
+    }
+    
+    .footer-bottom {
+        font-size: 12px;
+        margin-top: 30px;
+    }
+}
+
+/* Extra Small Mobile (below 320px) */
+@media (max-width: 319px) {
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+    
+    .hero-btn {
+        width: 90%;
+        font-size: 13px;
+    }
+    
+    .section-1 h2,
+    .section-2 h2,
+    .section-3 h2,
+    .section-4-head h1,
+    .info h2 {
+        font-size: 20px;
+    }
+    
+    .hero-image {
+        max-width: 200px;
+    }
+    
+    .hero-image img {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
     }
 }
