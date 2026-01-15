@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <head>
+        <header class="upper-header">
+            <div>
+                <i class="ri-phone-line"></i> +Sir ka no.
+                <i class="ri-mail-line"></i> Sir ka email bohot gandi hai likhi nhin gyi
+            </div>
+            <div>
+                <i class="ri-map-pin-line"></i>Sir ki rehaish
+            </div>
+        </header>
+
+        <nav>
+            <div class="logo-nav">
+                <img src="assets/image.png" alt="">
+            </div>
+            <div class="links">
+                <button class="btn-white home-btn-nav"><i class="ri-home-5-line"></i>Home</button>
+                <button class="btn-white"><i class="ri-group-line"></i>About</button>
+                <button class="btn-white"><i class="ri-book-open-line"></i>Courses</button>
+                <button class="btn-white"><i class="ri-multi-image-line"></i>Gallery</button>
+                <button class="btn-white"><i class="ri-account-box-line"></i>Contact</button>
+                <button class="btn-nav">Apply Now</button>
+            </div>
+            <div class="menu"><!--=============== Start OffCanvas UI ===============-->
+                <section class="speedyui speedyui-offcanvas py-4">
+                    <div class="container-fluid px-4 px-lg-5">
+                        <div class="d-flex">
+                            <button
+                                class="btn position-relative d-inline-flex align-items-center overflow-hidden ms-auto rounded-pill p-3"
+                                data-bs-toggle="offcanvas" href="#offcanvas" role="button" aria-controls="offcanvas">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor"
+                                    class="bi bi-list" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z" />
+                                </svg>
+                                <!-- OffCanvas -->
+                            </button>
+                        </div>
+
+                        <div class="offcanvas offcanvas-end bg-white shadow border-0 " data-bs-scroll="true"
+                            data-bs-backdrop="true" tabindex="-1" id="offcanvas" aria-labelledby="offcanvasLabel">
+                            <div class="offcanvas-header justify-content-between px-4 px-md-5 py-0 my-5">
+                                <img src="/assets/image.png" alt="">
+                                <button type="button" class="btn-close border rounded-pill shadow-none p-3"
+                                    data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                            </div>
+                            <div
+                                class="offcanvas-body d-flex flex-column justify-content-between px-4 px-lg-5 pt-0 pb-4">
+                                <div>
+                                    <ul class="list-unstyled">
+                                        <li><i class="ri-arrow-right-double-line"></i>
+                                            <a href="#"
+                                                class="d-flex align-items-start text-decoration-none gap-3 mb-3">
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li><i class="ri-arrow-right-double-line"></i>
+                                            <a href="#"
+                                                class="d-flex align-items-start text-decoration-none gap-3 mb-3">
+                                                <span class="contact-icon lh-lg d-inline-flex align-items-center mt-2">
+                                                </span>
+                                                <div class="btn-div">
+
+                                                    <button class="btn-white btn-white-hidden"><i
+                                                            class="ri-account-box-line"></i>Contact</button>
+                                                    <span class="d-block"><span class="__cf_email__"
+                                                            data-cfemail="4a222f263a0a33253f3839233e2f64292527">
+                                                            <button class="btn-white btn-white-hidden home-btn-nav"><i
+                                                                    class="ri-home-5-line"></i>Home</button></span></span>
+                                                    <span class="d-block"><span class="__cf_email__"
+                                                            data-cfemail="4a222f263a0a33253f3839233e2f64292527">
+                                                            <button class="btn-white btn-white-hidden"><i
+                                                                    class="ri-group-line"></i>About</button></span></span>
+                                                    <span class="d-block"><span class="__cf_email__"
+                                                            data-cfemail="4a222f263a0a33253f3839233e2f64292527">
+                                                            <button class="btn-white btn-white-hidden"><i
+                                                                    class="ri-book-open-line"></i>Courses</button></span></span>
+                                                    <span class="d-block"><span class="__cf_email__"
+                                                            data-cfemail="4a222f263a0a33253f3839233e2f64292527"> <button
+                                                                class="btn-white btn-white-hidden"><i
+                                                                    class="ri-multi-image-line"></i>Gallery</button>
+                                                        </span></span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li><i class="ri-arrow-right-double-line"></i>
+                                            <a href="#"
+                                                class="d-flex align-items-start text-decoration-none gap-3 mb-3">
+                                                <span class="contact-icon d-inline-flex align-items-center mt-2">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                                        fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+                                                        <path
+                                                            d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z" />
+                                                    </svg>
+                                                </span>
+                                                <div>
+                                                    <span class="d-block mb-1">( +44 ) 11 22 33 44</span>
+                                                    <span class="d-block">( +92 ) 55 66 77 88</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <ul class="social-listing d-flex align-items-center gap-2 list-unstyled mt-4">
+                                    <li><i class="ri-arrow-right-double-line"></i>
+                                        <a href="#"
+                                            class="position-relative d-flex align-items-center justify-content-center rounded-pill">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                                fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z" />
+                                            </svg>
+                                        </a>
+                                    </li>
+                                    <li><i class="ri-arrow-right-double-line"></i>
+                                        <a href="#"
+                                            class="position-relative d-flex align-items-center justify-content-center rounded-pill">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                                fill="currentColor" class="bi bi-reddit" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M6.167 8a.831.831 0 0 0-.83.83c0 .459.372.84.83.831a.831.831 0 0 0 0-1.661zm1.843 3.647c.315 0 1.403-.038 1.976-.611a.232.232 0 0 0 0-.306.213.213 0 0 0-.306 0c-.353.363-1.126.487-1.67.487-.545 0-1.308-.124-1.671-.487a.213.213 0 0 0-.306 0 .213.213 0 0 0 0 .306c.564.563 1.652.61 1.977.61zm.992-2.807c0 .458.373.83.831.83.458 0 .83-.381.83-.83a.831.831 0 0 0-1.66 0z" />
+                                                <path
+                                                    d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.828-1.165c-.315 0-.602.124-.812.325-.801-.573-1.9-.945-3.121-.993l.534-2.501 1.738.372a.83.83 0 1 0 .83-.869.83.83 0 0 0-.744.468l-1.938-.41a.203.203 0 0 0-.153.028.186.186 0 0 0-.086.134l-.592 2.788c-1.24.038-2.358.41-3.17.992-.21-.2-.496-.324-.81-.324a1.163 1.163 0 0 0-.478 2.224c-.02.115-.029.23-.029.353 0 1.795 2.091 3.256 4.669 3.256 2.577 0 4.668-1.451 4.668-3.256 0-.114-.01-.238-.029-.353.401-.181.688-.592.688-1.069 0-.65-.525-1.165-1.165-1.165z" />
+                                            </svg>
+                                        </a>
+                                    </li>
+                                    <li><i class="ri-arrow-right-double-line"></i>
+                                        <a href="#"
+                                            class="position-relative d-flex align-items-center justify-content-center rounded-pill">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                                fill="currentColor" class="bi bi-pinterest" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M8 0a8 8 0 0 0-2.915 15.452c-.07-.633-.134-1.606.027-2.297.146-.625.938-3.977.938-3.977s-.239-.479-.239-1.187c0-1.113.645-1.943 1.448-1.943.682 0 1.012.512 1.012 1.127 0 .686-.437 1.712-.663 2.663-.188.796.4 1.446 1.185 1.446 1.422 0 2.515-1.5 2.515-3.664 0-1.915-1.377-3.254-3.342-3.254-2.276 0-3.612 1.707-3.612 3.471 0 .688.265 1.425.595 1.826a.24.24 0 0 1 .056.23c-.061.252-.196.796-.222.907-.035.146-.116.177-.268.107-1-.465-1.624-1.926-1.624-3.1 0-2.523 1.834-4.84 5.286-4.84 2.775 0 4.932 1.977 4.932 4.62 0 2.757-1.739 4.976-4.151 4.976-.811 0-1.573-.421-1.834-.919l-.498 1.902c-.181.695-.669 1.566-.995 2.097A8 8 0 1 0 8 0z" />
+                                            </svg>
+                                        </a>
+                                    </li>
+                                </ul><!--.social-listing-->
+                            </div><!--.offcanvas-body-->
+                        </div><!--.offcanvas-->
+                    </div><!--.container-->
+                </section><!--.speedyui-offcanvas-->
+                <!--=============== End OffCanvas UI ===============-->
+
+            </div>
+        </nav>
+    </head>
+
+
+    <main>
+        <section class="hero">
+            <div class="hero-1">
+                <h1>Building Skills <br><span>
+                        For a Successful <br>Future.</span></h1>
+                <h4>We help students build practical digital skills, boost confidence, and grow with hands-on learning
+                    in a supportive environment.</h3>
+                    <button class="hero-btn">Get started today <i class="ri-arrow-right-long-line"></i></button>
+            </div>
+            <div class="hero-image">
+                <img src="/assets/image copy.png" alt="Hero Image">
+            </div>
+
+        </section>
+        <div style="font-size: 5px;">&nbsp;</div>
+        <section class="section-1">
+            <div class="text-center">
+                <p class="text-section-1">COURSE CATEGORIES</p>
+                <h2>Popular Courses <span>To Learn</span></h2>
+                <div>
+                    <div class="section-1-line"></div>
+                </div>
+            </div>
+            <div class="cards">
+                <div class="card card1">
+                    <div class="card-logo"><i class="ri-code-line"></i></div>
+                    <h3 class="card-heading">Web Development Basics</h3>
+                    <p>Building modern and responsive websites</p>
+                    <a href="#">Learn More <i class="ri-arrow-right-s-line"></i></a>
+                </div>
+                <div class="card card2">
+                    <div class="card-logo"><i class="ri-code-line"></i></div>
+                    <h3 class="card-heading">Web Development Basics</h3>
+                    <p>Building modern and responsive websites</p>
+                    <a href="#">Learn More <i class="ri-arrow-right-s-line"></i></a>
+                </div>
+                <div class="card card3">
+                    <div class="card-logo"><i class="ri-code-line"></i></div>
+                    <h3 class="card-heading">Web Development Basics</h3>
+                    <p>Building modern and responsive websites</p>
+                    <a href="#">Learn More <i class="ri-arrow-right-s-line"></i></a>
+                </div>
+            </div>
+            <div class="button">
+                <button>View All Courses <i class="ri-arrow-right-s-line"></i></button>
+            </div>
+        </section>
+
+        <section class="section-2">
+            <div>
+                <p>WHO WE ARE</p>
+                <h2>Why Choose <span>AL-Mustafa Academy?</span></h2>
+                <div style="display: flex; justify-content: space-between;">
+                    <div class="who">
+                        <div class="who-main">
+                            <div class="who-logo"><i class="ri-circle-fill"></i></div>
+                            <div class="who-text">
+                                <h3>Expert Instructors</h3>
+                                <p>Our courses are taught by experienced teachers who know their field well. They share
+                                    practical knowledge and guide students step by step to succeed in real work.</p>
+                            </div>
+                        </div>
+                        <div class="who-main">
+                            <div class="who-logo"><i class="ri-circle-fill"></i></div>
+                            <div class="who-text">
+                                <h3>Career Opportunities</h3>
+                                <p>We help students gain the skills and knowledge needed for good jobs. Our training and
+                                    support prepare every student to do well in their chosen career.</p>
+                            </div>
+                        </div>
+                        <div class="who-main">
+                            <div class="who-logo"><i class="ri-circle-fill"></i></div>
+                            <div class="who-text">
+                                <h3>Student Community</h3>
+                                <p>Join a friendly community of students who learn, share, and grow together. Make new
+                                    friends and connections that last beyond the classroom.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="who-img">
+                        <img width="448px" src="https://academyalmustafa.netlify.app/assets/5230311-Cqvh_GlW.jpg"
+                            alt="">
+                    </div>
+                </div>
+
+                <div>
+                    <button>Know About Us <i class="ri-arrow-right-s-line"></i></button>
+                </div>
+        </section>
+
+        <section class="section-3">
+            <p>ABOUT US</p>
+            <h2>Find Helpful Answers Here</h2>
+            <div>
+                <div class="faq">
+
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3>What courses do we offer?</h3>
+                            <span class="arrow"><i class="ri-arrow-down-s-line"></i></span>
+                        </div>
+                        <div class="faq-body">
+                            <p>We provide practical digital training designed to help you gain real-world skills and
+                                succeed in the tech industry.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3>Learn the Skill That Matter</h3>
+                            <span class="arrow"><i class="ri-arrow-down-s-line"></i></span>
+                        </div>
+                        <div class="faq-body">
+                            <p>Our programs take you from beginner to advanced, giving you the knowledge and confidence
+                                to excel in tech careers.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3>Start Your Tech Journey</h3>
+                            <span class="arrow"><i class="ri-arrow-down-s-line"></i></span>
+                        </div>
+                        <div class="faq-body">
+                            <p>At Al Mustafa Academy, we offer hands-on learning that prepares you for the digital world
+                                and future opportunities.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3>Your Path to a Digital Career</h3>
+                            <span class="arrow"><i class="ri-arrow-down-s-line"></i></span>
+                        </div>
+                        <div class="faq-body">
+                            <p>Gain in-demand skills through practical training and expert guidance, readying you for
+                                success in tech.</p>
+                        </div>
+                    </div>
+
+                </div>
+        </section>
+
+        <section class="section-4">
+            <div class="section-4-head">
+                <p class="text-section-4">TESTIMONIALS</p>
+                <h1>Students <span>Feedback</span></h1>
+                <p>At AL-Mustafa Academy, our students' success speaks for itself. Here's what some of them have to say
+                    about their experience.</p>
+            </div>
+            <!-- LEFT SLIDER -->
+            <div class="testimonial-section">
+                <div class="slider">
+                    <div class="slides">
+
+                        <div class="slide active">
+                            <div class="stars">★★★★★</div>
+                            <p class="text">
+                                "Perfect institute for web development learners! Sir Saad Ali teaches
+                                with clarity and focuses on practical skills."
+                            </p>
+                            <div class="user">
+                                <img width="50px" src="https://academyalmustafa.netlify.app/assets/talib-B9mDyZjC.png">
+                                <div>
+                                    <h4>Talib Hussain Khan</h4>
+                                    <span>Web Development</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="slide">
+                            <div class="stars">★★★★★</div>
+                            <p class="text">
+                                "Best learning experience! Projects helped me gain confidence."
+                            </p>
+                            <div class="user">
+                                <img src="https://i.pravatar.cc/60?img=2">
+                                <div>
+                                    <h4>Ali Raza</h4>
+                                    <span>Frontend Developer</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="slide">
+                            <div class="stars">★★★★★</div>
+                            <p class="text">
+                                "Highly recommended for beginners and professionals."
+                            </p>
+                            <div class="user">
+                                <img src="https://i.pravatar.cc/60?img=3">
+                                <div>
+                                    <h4>Usman Khan</h4>
+                                    <span>Full Stack</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="controls">
+                        <button id="prev"><i class="ri-arrow-left-line"></i></button>
+                        <div class="dots"></div>
+                        <button id="next"><i class="ri-arrow-right-line"></i></button>
+                    </div>
+                </div>
+
+                <div class="info">
+                    <h2>People Love To <span>Learn</span> With Us</h2>
+                    <p class="text-1">
+                        Join thousands of successful students who have transformed their careers
+                        with our industry-leading courses.
+                    </p>
+
+                    <div class="stats">
+                        <div>
+                            <h1>90%</h1>
+                            <p>STUDENTS COMPLETE COURSE SUCCESSFULLY</p>
+                        </div>
+                        <div>
+                            <h1 class="green">9/10</h1>
+                            <p>USERS REPORTED BETTER LEARNING OUTCOMES</p>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <div>
+                            <h2 class="purple">2K+</h2>
+                            <p>Happy Students</p>
+                        </div>
+                        <div>
+                            <h2 class="red">50+</h2>
+                            <p>Projects Completed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <button id="topBtn"><i class="ri-arrow-up-line"></i></button>
+
+    </main>
+    <footer class="footer">
+  <div class="footer-container">
+
+    <!-- About -->
+    <div class="footer-box">
+      <img src="https://academyalmustafa.netlify.app/assets/logo-Cu5aXvUH.png" class="footer-logo">
+      <p>
+        Al Mustafa Academy is committed to quality education and holistic
+        development, providing programs that empower students with
+        knowledge and skills for a successful future.
+      </p>
+
+      <div class="social-icons">
+        <a href="#"><i class="ri-facebook-fill"></i></a>
+        <a href="#"><i class="ri-instagram-line"></i></a>
+      </div>
+    </div>
+
+    <!-- Courses -->
+    <div class="footer-box">
+      <ul>
+      <h3>Our Courses</h3>
+        <li><i class="ri-arrow-right-double-line"></i>Web Development Basics</li>
+        <li><i class="ri-arrow-right-double-line"></i>Modern Web Development (MERN)</li>
+        <li><i class="ri-arrow-right-double-line"></i>App Development (React Native)</li>
+        <li><i class="ri-arrow-right-double-line"></i>Microsoft Office</li>
+        <li><i class="ri-arrow-right-double-line"></i>Graphic Designing</li>
+        <li><i class="ri-arrow-right-double-line"></i>Video Animation</li>
+      </ul>
+    </div>
+
+    <!-- Explore -->
+    <div class="footer-box">
+      <ul>
+      <h3>Explore</h3>
+        <li><i class="ri-arrow-right-double-line"></i>Home</li>
+        <li><i class="ri-arrow-right-double-line"></i>About Us</li>
+        <li><i class="ri-arrow-right-double-line"></i>Our Courses</li>
+        <li><i class="ri-arrow-right-double-line"></i>Contact Us</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-box">
+      <h3>Contact Info</h3>
+      <p><i class="ri-map-pin-line"></i> Al-Mustafa Academy, Flat No. 204, Block B, Al Ramzan Terrace Garden West, Karachi.</p>
+      <p><i class="ri-phone-line"></i> +92 3242513101</p>
+      <p><i class="ri-mail-line"></i> mohammadsaadali786.92@gmail.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    Copyright © 2026 <span>AL-Mustafa Academy</span>. All Rights Reserved
+  </div>
+</footer>
+
+
+    <script src="app.js"></script>
+    <script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
